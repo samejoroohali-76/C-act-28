@@ -1,0 +1,48 @@
+.container {
+    background-color: aqua;
+    color: blue;
+    width: 300px;
+    height: 200px;
+    position: static;
+}
+.container2 {
+    background-color: lightgreen;
+    color: darkgreen;
+    width: 300px;
+    height: 200px;
+    position: static;  
+}
+.fixed {
+    top: 0px;
+    left: 300px;
+    background-color: green;
+    color: white;
+    width: 300px;
+    height: 200px;
+    position: fixed;
+}
+.absolute {
+    top: 200px;
+    left: 300px;
+    background-color: olivedrab;
+    color: pink;
+    width: 300px;
+    height: 200px;
+    position: absolute;
+}
+.sticky {
+    top: 0px;
+    left: 0px;
+    background-color: orange;
+    color: red;
+    width: 300px;
+    height: 200px;
+    position: sticky;
+}
+.relative {
+    background-color: yellow;
+    color: brown;
+    width: 300px;
+    height: 200px;
+    position: relative;
+}
